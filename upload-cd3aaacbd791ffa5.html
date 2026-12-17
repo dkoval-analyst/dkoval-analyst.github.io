@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dmytro Koval — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef0f4,#0b1020);--card:light-dark(#fff,#141a2e);--ink:light-dark(#1b2233,#e6e9f2);--mute:light-dark(#5d6577,#a3aac0);--side:#13203f;--sideink:#e8ecf5;--acc:#f0a81c;--accd:light-dark(#b9780a,#f0a81c);--chip:#253563;--line:light-dark(#f0a81c,#c4890f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.cv{max-width:1060px;margin:32px auto;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);background:var(--card);box-shadow:0 10px 40px rgba(0,0,0,.12);border-radius:6px;overflow:hidden}
+aside{background:var(--side);color:var(--sideink);padding:36px 28px}
+aside h1{font-size:40px;line-height:1.05;margin:0;font-weight:700;color:#fff}
+.role{color:var(--acc);font-weight:600;font-size:17px;margin:12px 0 28px}
+aside h2{color:var(--acc);font-size:13px;letter-spacing:.08em;margin:26px 0 10px;font-weight:700}
+aside p{margin:2px 0}
+aside a{text-decoration:none;border-bottom:1px solid rgba(240,168,28,.5)}
+aside a:hover{color:var(--acc)}
+.grp{font-weight:600;margin:12px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{background:var(--chip);border-radius:3px;padding:2px 7px;font-size:13px}
+.edu b{display:block;margin-top:10px}
+main{padding:36px 40px}
+main h2{font-size:14px;letter-spacing:.08em;margin:0 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line);font-weight:700}
+section+section{margin-top:30px}
+.job+.job{margin-top:18px}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-weight:700;font-size:16.5px}
+.jh time{font-weight:400;color:var(--mute);font-size:14px}
+.co{color:var(--accd);font-weight:600;font-size:14px;margin:2px 0 6px}
+ul{margin:0;padding-left:18px}li{margin:3px 0}
+.pr+.pr{margin-top:12px}
+.pr b{font-size:16px}.pr small{color:var(--mute);font-size:13px}
+.pr p{margin:2px 0}
+.pr a{color:var(--accd);font-weight:600}
+@media(max-width:760px){.cv{grid-template-columns:minmax(0,1fr);margin:0;border-radius:0}main{padding:28px 20px}aside{padding:30px 20px}}
+</style>
+</head>
+<body>
+<div class="cv">
+<aside>
+  <h1>Dmytro<br>Koval</h1>
+  <div class="role">Junior Data / Business Analyst</div>
+  <h2>CONTACT</h2>
+  <p>Kyiv, Ukraine</p>
+  <p>Remote or office · full-time</p>
+  <p><a href="mailto:dk.dmytro.koval@gmail.com">dk.dmytro.koval@gmail.com</a></p>
+  <p><a href="tel:+380776761827">+380 77 676 1827</a></p>
+  <p><a href="https://linkedin.com/in/%D0%B4%D0%BC%D0%B8%D1%82%D1%80%D0%BE-%D0%BA%D0%BE%D0%B2%D0%B0%D0%BB%D1%8C-256955335">LinkedIn</a> · <a href="https://t.me/d1ksasik">Telegram</a></p>
+  <h2>SKILLS</h2>
+  <div id="skills"></div>
+  <h2>EDUCATION</h2>
+  <div class="edu">
+    <b>Igor Sikorsky Kyiv Polytechnic Institute</b><p>Bachelor's · expected 2029</p><p>Distance format</p>
+    <b>Machine-Building College of Sumy State University</b><p>Professional Junior Bachelor · 2021–2025</p>
+    <b>Mate Academy</b><p>Data Analytics course</p>
+  </div>
+  <h2>LANGUAGES</h2>
+  <p>Ukrainian · native</p>
+  <p>English · Upper-Intermediate (B2)</p>
+</aside>
+<main>
+  <section>
+    <h2>SUMMARY</h2>
+    <p>Junior analyst with hands-on work in SQL, Python and Tableau across product, market research and freelance projects. I turn raw data into reports and dashboards that managers use to decide what to do next. Currently building FinPulse, my own analytics project. I study in a distance format, so I'm available for full-time work.</p>
+  </section>
+  <section>
+    <h2>EXPERIENCE</h2>
+    <div class="job">
+      <div class="jh"><span>Product Analyst</span><time>06/2026 – 09/2026</time></div>
+      <div class="co">Company under NDA · Kyiv</div>
+      <ul>
+        <li>Researched competitors and the market and delivered findings to management to support product decisions.</li>
+        <li>Tracked key product metrics in dashboards and prepared regular Excel reports for the team.</li>
+        <li>Coordinated up to 10 freelancers at a time: assigned tasks, reviewed deliverables, checked quality.</li>
+        <li>Tested new platform features and reported defects before release.</li>
+        <li>Handled user verification and limit changes under internal procedures.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="jh"><span>Data Analyst</span><time>10/2025 – 01/2026</time></div>
+      <div class="co">Ukrainian Business Awards · Kyiv</div>
+      <ul>
+        <li>Collected and analyzed data on 100+ companies across several industry niches.</li>
+        <li>Prepared the data and reports behind the public company rankings on the UBA website.</li>
+        <li>Cleaned and structured company data in Google Sheets for consistent comparison across niches.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="jh"><span>Freelance Data Analyst</span><time>01/2025 – 07/2025</time></div>
+      <div class="co">Self-employed</div>
+      <ul>
+        <li>Tracked CTR, conversion rate, revenue and costs for client projects.</li>
+        <li>Queried data in BigQuery with SQL; analyzed user behavior and retention in Python.</li>
+        <li>Built Tableau and Looker Studio dashboards to visualize user funnels.</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <h2>PROJECTS</h2>
+    <div class="pr"><b>FinPulse</b> <small>· own project · in progress</small><p>Building my own product and testing its key hypotheses with data.</p></div>
+    <div class="pr"><b>Sales Analytics</b> <small>· Python, SQL</small><p>Analyzed sales by customer segment to find trends and where revenue comes from.</p></div>
+    <div class="pr"><b>A/B Test Analysis</b> <small>· Python, SQL</small><p>Tested a product hypothesis, checked statistical significance and drew conclusions.</p></div>
+    <div class="pr"><b>Sales &amp; Session Dashboards</b> <small>· Tableau Public</small><p>Interactive dashboards of sales and session metrics for quick business monitoring.</p>
+      <p><a href="https://public.tableau.com/views/SalesDashboard_17411008563370/Dashboard1">Sales dashboard</a> · <a href="https://public.tableau.com/views/SessionAnalytics_17408483402360/SessionAnalyse">Session dashboard</a></p></div>
+  </section>
+</main>
+</div>
+<script>{
+const S=[["SQL",["CTE","Window functions","Optimization","BigQuery"]],["Python",["Pandas","NumPy","Matplotlib","Seaborn","EDA"]],["BI & Reporting",["Tableau","Looker Studio","Excel","Google Sheets"]],["Statistics",["A/B testing","Hypothesis testing","Sampling","Correlation"]],["Tools",["Git","Jira","Asana","Google Analytics","Jupyter"]]];
+const e=s=>s.replace(/&/g,'&amp;');
+document.getElementById('skills').innerHTML=S.map(([g,a])=>`<div class="grp">${e(g)}</div><div class="chips">${a.map(x=>`<span>${e(x)}</span>`).join('')}</div>`).join('');
+}</script>
+</body>
+</html>
